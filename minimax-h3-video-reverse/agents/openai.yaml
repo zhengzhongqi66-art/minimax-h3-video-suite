@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiniMax H3 视频反推与动作迁移"
+  short_description: "反推源片叙事与声画、追踪换人换装动作，或对照生成结果定点修词"
+  default_prompt: "使用 $minimax-h3-video-reverse 核看源片。新片叙事先复述确认，默认图文重建，仅明确迁移动作时直接映射；要成稿时先按工坊目标确定交付方式，仅诊断不写稿。"

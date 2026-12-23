@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiniMax H3 视频工坊提示词"
+  short_description: "确定单条、同项目续接或独立多组，编写提示词并核算引导与净时长"
+  default_prompt: "使用 $h3-prompt-writing 为 MiniMax H3 视频工坊写提示词，先按目标和现有项目确定交付方式，再逐段给完整正文和配时。"

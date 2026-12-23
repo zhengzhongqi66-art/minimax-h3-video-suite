@@ -1,0 +1,4 @@
+Official prompt examples: Viggle/Viggle-Remake, Copyright 2026 Viggle AI.
+Upstream identifies examples code and prompts as Apache-2.0. See LICENSE-CODE.
+Original URLs, revisions and SHA256 hashes are recorded in ../sources.json.
+The ten .txt prompt files are unchanged copies.

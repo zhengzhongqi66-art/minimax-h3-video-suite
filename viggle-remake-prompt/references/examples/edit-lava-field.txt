@@ -1,0 +1,26 @@
+subject_definitions:
+<Video 1> is the source video for the target video edit.
+<Picture 1> is a frame of the target video, exactly as the target video shows it at that moment.
+<Subject 1> is the dancer: a slim woman with long black hair in a high ponytail, a loose white short-sleeved top and loose white trousers, barefoot.
+<Subject 2> is the setting from <Video 1>: a sunny forest creek - the big flat pale boulder she dances on, the rushing stream and small white cascade, the amber pool, mossy rocks, tree trunks in the left foreground and green summer forest behind.
+<Subject 3> is a black volcanic lava field in daylight: a flat slab of rough black lava rock under her feet, jagged black lava rocks all around with faint wisps of white steam and a few thin glowing orange cracks, a wide black lava plain stretching behind her, and in the far distance at the right a dark volcano cone spurting a fountain of orange lava with a tall grey ash plume rising into a hazy pale blue sky; no trees, no water, no plants, no other people, no lettering anywhere.
+
+summary:
+[video editing] The target video is an edited version of <Video 1>. <Subject 1> dances exactly the same barefoot improvisation as in <Video 1> - the steps across the rock, the deep lunges, the arms reaching and sweeping, the raised arm and the final turn - with the same framing, gentle handheld camera motion and timing, but she no longer dances in a forest creek: she dances on <Subject 3>. The pale boulder becomes a slab of black lava rock, the creek, rocks and forest become the black lava field, and the trees are gone, so the erupting volcano is seen in the distance behind her.
+
+retention_analysis:
+<Video 1> (source video editing): fully_preserved - the gentle handheld camera motion, every body movement of the dancer and their timing are copied frame for frame.
+<Picture 1> (target keyframe): fully_preserved - the target video passes through this exact frame.
+<Subject 1> (appears in [Shot 1]): fully_preserved - her face, black ponytail, white top, white trousers, bare feet, her shadow and every movement are retained, with the same bright daylight on her.
+<Subject 2> (appears in [Shot 1]): replaced - the whole forest creek is replaced by <Subject 3> in every frame; no trees, no tree trunks, no leaves, no water, no cascade and no pale boulder remain anywhere.
+<Subject 3> (appears in [Shot 1]): new - the black lava slab where the boulder was, the jagged black lava field where the creek and rocks were, and the lava plain, the erupting volcano and the hazy sky where the forest was.
+
+detailed_description:
+The target video is in natural documentary dance-film style, gentle handheld camera from slightly below, bright hazy daylight, a raw black volcanic landscape.
+[Shot 1] From 00:00.000 to the end, one continuous shot. From the very first frame the black lava field fills the whole picture around <Subject 1>, with the volcano spurting orange lava and its grey ash plume in the distance at the upper right, and it stays there in every frame. At 00:00.000 she stands on the black lava slab with one arm stretched out behind her, then from 00:00.500 to 00:02.000 she walks to the right across the slab, arms swinging low. At 00:02.083 she is in mid-step, seen from the side, arms down, the steaming black lava and the distant erupting volcano behind her, and the scene matches <Picture 1>. From 00:02.500 to 00:06.500 she sinks into a deep lunge to the right, back leg stretched long, and reaches both arms forward, wrists curling and opening. From 00:07.000 to 00:08.500 she rises, reaching one arm up and out to the right. At 00:09.000 she lifts one arm straight up above her head, then from 00:09.500 to 00:10.500 she steps into another wide lunge with her arms spread. From 00:11.000 to the end she swings one arm overhead and turns to the right, low on her bent legs. The camera drifts gently with her; the lava field, steam and the volcano stay consistent behind her throughout.
+
+overall_soundscape:
+The soundtrack of <Video 1>, unchanged.
+
+non_diegetic_music:
+N/A

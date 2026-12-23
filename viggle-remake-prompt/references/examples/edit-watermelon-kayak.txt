@@ -1,0 +1,30 @@
+subject_definitions:
+<Video 1> is the source video for the target video edit.
+<Picture 1> is a frame of the target video, exactly as the target video shows it at that moment.
+<Picture 2> is a frame of the target video, exactly as the target video shows it at that moment.
+<Subject 1> is the paddler in a grey cap, light shirt and red life vest, small in frame, holding a double paddle with yellow blades.
+<Subject 2> is the long red-and-white sea kayak <Subject 1> sits in, in <Video 1>.
+<Subject 3> is one giant long half-moon slice of watermelon exactly the length of the kayak: it floats on its curved green rind with dark green stripes like a boat hull, its flat top face is bright juicy red flesh covered with black seeds, with a thin pale white band between the red flesh and the green rind; <Subject 1> sits in the middle of it.
+<Subject 4> is the setting from <Video 1>: clear green shallow sea water over dark seaweed, a bank of tall green reeds, a pine forest behind, a pink granite rock and grey boulders on the shore, bright summer sun.
+
+summary:
+[video editing] The target video is an edited version of <Video 1>. The drone follows <Subject 1> exactly as in <Video 1>, but instead of a kayak <Subject 1> sits on a giant floating slice of watermelon and paddles it to the left across the clear green shallows, with the same framing, drone motion, paddle strokes, light and timing as <Video 1>.
+
+retention_analysis:
+<Video 1> (source video editing): fully_preserved - the framing, the drone tracking to the left, every paddle stroke and its timing, the water, the seaweed, the reeds, the forest and the rocks are copied frame for frame.
+<Picture 1> (target keyframe): fully_preserved - the target video passes through this exact frame.
+<Picture 2> (target keyframe): fully_preserved - the target video passes through this exact frame.
+<Subject 1> (appears in [Shot 1]): fully_preserved - the paddler's cap, shirt, life vest, posture and every paddle stroke are retained.
+<Subject 2> (appears in [Shot 1]): replaced - the kayak is replaced by <Subject 3> in every frame; no white hull, no red deck, no hatches and no rudder remain anywhere.
+<Subject 3> (appears in [Shot 1]): new - the same watermelon slice in every frame, exactly as in <Picture 1> and <Picture 2>, in the kayak's place, at its length and angle: it glides steadily to the left through the water, its pointed left end in front, a small wake trailing behind its right end, rocking gently with each paddle stroke.
+<Subject 4> (appears in [Shot 1]): fully_preserved - the water, the seaweed, the reeds, the forest, the pink rock and the grey boulders are retained.
+
+detailed_description:
+The target video is a bright, photorealistic summer drone shot of a clear green sea inlet, sunny daylight, the drone looking down at an angle and tracking slowly to the left. No text and no lettering anywhere.
+[Shot 1] From 00:00.000 <Subject 1> sits in the middle of the giant watermelon slice of <Subject 3> in the lower centre of the frame and paddles it to the left, dipping the yellow paddle blades left and right in turn; the red flesh with its black seeds faces up, the striped green rind sits in the water. A pink granite rock is on the right. At 00:02.083 the scene matches <Picture 1>. From 00:02.083 to 00:10.417 the slice glides steadily to the left as the drone follows it, the pink rock slides out of the right edge and grey boulders come in at the lower left, the reed bank and the pines passing behind. At 00:10.417 the scene matches <Picture 2>: <Subject 1> raises the paddle with a yellow blade up, the grey boulders at the lower left. At 00:12.917 the watermelon slice is still gliding to the left in the lower centre of the frame, exactly where the kayak is in <Video 1>.
+
+overall_soundscape:
+The soundtrack of <Video 1>, unchanged.
+
+non_diegetic_music:
+N/A

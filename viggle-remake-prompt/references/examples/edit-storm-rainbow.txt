@@ -1,0 +1,22 @@
+subject_definitions:
+<Video 1> is the source video for the target video edit.
+<Picture 1> is a frame of the target video, exactly as the target video shows it at that moment.
+<Subject 1> is the setting from <Video 1>, now just after a summer storm: the same river meadow seen from the same grassy bank, the sky full of heavy dark slate-blue storm clouds retreating across the top of the frame, darkest at the top left, with a band of bright pale sky opening behind them; bright warm low sunlight breaking through and lighting the dry hill, the cottonwood trees and the grass golden-green against the dark clouds; a vivid, complete rainbow with saturated red, orange, yellow, green, blue and violet bands arching across the dark sky over the hill, with a faint second rainbow above it; the tall grass and reeds dark green and glistening with water drops, the driftwood root in the foreground dark and shiny with rain, the gravel bar dark and wet, the river reflecting the bright sky and the dark clouds. No rain is falling.
+
+summary:
+[video editing] The target video is an edited version of <Video 1>. The same static view of the river meadow exactly as in <Video 1>, but the clear sunny day is now the moment just after a summer storm: dark storm clouds retreat across the sky, bright sunlight breaks through onto the hill and the trees, the grass, reeds and driftwood glisten wet, and a vivid full rainbow arches over the hill, from the very first frame to the last, with exactly the same framing, river flow and timing as <Video 1>.
+
+retention_analysis:
+<Video 1> (source video editing): fully_preserved - the fixed framing, the flowing river and its moving ripples, the swaying grass, reeds and leaves, and the shape and position of every tree, the hill, the banks, the gravel bar, the driftwood and the stump are copied frame for frame.
+<Picture 1> (target keyframe): fully_preserved - the target video passes through this exact frame.
+<Subject 1> (appears in [Shot 1]): changed - every tree, reed, the hill, the river banks, the gravel bar, the driftwood root and the stump stay exactly in place and keep exactly their shape; only the weather, the light and the sky change, in every frame and in every part of the frame, including the edges: the blue sky becomes dark retreating storm clouds with a vivid full rainbow over the hill, the land is lit by bright breaking sunlight, and the grass, reeds, driftwood and gravel are soaked and glistening, as in <Picture 1>.
+
+detailed_description:
+The target video is a vivid, cinematic landscape shot of a river meadow just after a summer storm, dramatic contrast between the dark storm clouds and the bright sunlit land, saturated rainbow colours, a static ground-level camera on a tripod. No added captions, titles or logos.
+[Shot 1] From 00:00.000 to 00:12.208, the camera stays perfectly still exactly as in <Video 1>. From the very first frame heavy dark slate-blue storm clouds fill the upper sky, darkest at the top left, with a band of bright pale sky opening behind them, and a vivid, complete rainbow arches across the dark clouds over the dry hill, its red, orange, yellow, green, blue and violet bands clear and saturated, a faint second rainbow above it. At 00:00.125 the scene matches <Picture 1>. Bright warm sunlight breaking through lights the hill, the cottonwood trees and the far bank in glowing golden-green against the dark clouds. The broad river flows away to the right exactly as in <Video 1>, its ripples glinting and reflecting the bright sky and the dark clouds. The tall grass and reeds on the left, dark green and glistening with water drops, sway gently in the breeze exactly as in <Video 1>; the driftwood root in the foreground is dark and shiny with rain, the gravel bar on the far bank is dark and wet. The rainbow stays steady in the same place over the hill for the whole shot, and the storm clouds drift very slowly to the left; the light stays the same to the end. No rain falls.
+
+overall_soundscape:
+The natural ambience of <Video 1>: the river flowing, birdsong and a light breeze in the grass, unchanged.
+
+non_diegetic_music:
+N/A

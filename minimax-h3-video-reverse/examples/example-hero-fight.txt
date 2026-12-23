@@ -1,0 +1,28 @@
+subject_definitions:
+<Video 1> is the eight-second courtyard fight to edit, supplying the roles, camera path, cut points and timing.
+<Subject 1> takes the long-spear role in <Video 1>. From <Picture 1> retain the smooth yellow head tapering into a broad pear-shaped body, round green eyes, thin smile, cream belly, long arms and dark gray hands and feet.
+<Subject 2> takes the short-blade role in <Video 1>. From <Picture 2> retain Feidudu's golden-yellow body, asymmetric long ears, tapered muzzle, large brown nose, small eyes and pale belly.
+<Subject 3> is the wet stone courtyard in <Video 1>, with steps, walls, railings, lanterns and deep architectural perspective.
+<Subject 4> is the paired performance in <Video 1>, including spacing, grips, weapon contact, foreground passes and reactions.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. The two 3D figures from <Picture 1> and <Picture 2> perform <Subject 4> in <Subject 3> with the source framing and pace. <Subject 1> holds the spear and <Subject 2> carries the short blade throughout.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - the proportions and green-eyed silhouette of <Picture 1> from every angle.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - the long ears, muzzle, nose and golden proportions of <Picture 2>.
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - paving, walls, spatial depth and desaturated light.
+<Subject 4> (appears in [Shot 1], [Shot 2], [Shot 3]): attribute_transfer - the two performers inherit the movement, contact and overlap sequence, with only the grip and reach adjustments their proportions require.
+<Video 1> (entire sequence): partially_preserved - retain the setting, weapons, camera, shot lengths and action order while changing both performers.
+
+detailed_description:
+Two solid 3D figures share the damp, dimly lit space of <Video 1>. Reflections on the stone, contact shadows and the changing overlap of bodies and weapons keep the figures grounded.
+[Shot 1] In a medium view of <Subject 3>, <Subject 1> faces the camera with the long spear while <Subject 2> occupies the near foreground with the short blade in the right hand. <Subject 1> steps off the stone stair into the open space. As the camera tracks sideways, the spear shaft crosses the foreground. The rising blade meets it briefly and the two props spring apart.
+[Shot 2] At 00:01.750, cut in close on <Subject 2> and the blade still swinging away. The long ears and brown nose remain legible as the spear and part of <Subject 1> sweep through the foreground. As the shaft clears the frame, <Subject 2> reappears turning toward the steps, the short blade still in the same hand and the long ears trailing the turn.
+[Shot 3] At 00:05.000, return to the wider two-person view. The camera continues sideways as <Subject 2> carries the turn toward the stair and <Subject 1> moves past in the near foreground. Their silhouettes overlap for a moment. They emerge at opposite depths, the spear with <Subject 1>, the blade with <Subject 2>. The shot ends as both turn back toward each other, still moving.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

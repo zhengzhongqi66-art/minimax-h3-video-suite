@@ -1,0 +1,29 @@
+subject_definitions:
+<Video 1> is the office action clip to edit. It supplies the order, framing and timing of the floor-level views and the higher closing angle.
+<Subject 1> takes the role of the performer seen from behind in the opening of <Video 1>. His appearance comes from <Picture 1>: short blond hair, clean-shaven face, a fitted blue textured suit with a continuous visible back, gold shoulders and belt, red gloves and boots.
+<Subject 2> takes the role of the performer on the office floor in <Video 1>. His appearance comes from <Picture 2>: swept-back dark hair, full beard, long black coat, patterned shirt, dark trousers and black boots.
+<Subject 3> is the bright office from <Video 1>, including the desks, chairs, gray floor and overhead lights.
+<Subject 4> is the pair's movement and interaction with the weapon props in <Video 1>.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1>. <Subject 1> and <Subject 2> perform <Subject 4> in <Subject 3>. The edit retains the low camera positions, shift to a higher angle, cut order and closing frame.
+
+retention_analysis:
+<Subject 1> (rear and foreground views): fully_preserved - the blond hair, exposed blue suit back and red boots from <Picture 1>.
+<Subject 2> (floor-level and close views): fully_preserved - the beard, long black coat, trousers and boots from <Picture 2>.
+<Subject 3> (all shots): fully_preserved - the arrangement of furniture, floor perspective and office lighting.
+<Subject 4> (all shots): attribute_transfer - each target follows the body path, timing and prop placement of the corresponding source performer.
+<Video 1> (all shots): partially_preserved - the action, camera and setting remain while both performers change.
+
+detailed_description:
+Photorealistic office action, with the floor-level perspective and consistent overhead illumination of <Video 1>. The office fills the frame to the upper-right edge.
+[Shot 1] In the low rear view of <Subject 3>, <Subject 1> fills the foreground, the blue fabric visible across his back down to the gold belt. He plants his left red boot beside a gray chair, turns his shoulders toward the desk and lowers the foam prop sword in his right hand. The tip pauses just above the floor.
+[Shot 2] At 00:02.000, cut to a floor-level close view of <Subject 2>, seated against the desk. His eyes move from the sword tip at the frame edge up toward <Subject 1>. His eyebrows lift; his left palm stays braced on the floor.
+[Shot 3] At 00:03.250, cut back to the low two-person view. With his left boot planted beside the chair, <Subject 1> shifts his right foot back. <Subject 2> pushes against his left palm and starts drawing his right knee up beneath his coat.
+[Shot 4] At 00:03.792, cut higher over the same chair as the knee comes up. The right boot of <Subject 2> settles flat beside the desk, his left palm still supporting him. <Subject 1> remains upright by the chair, the foam sword hanging low from his right hand. The shot ends with <Subject 2> still half seated.
+
+overall_soundscape:
+N/A
+
+non_diegetic_music:
+N/A

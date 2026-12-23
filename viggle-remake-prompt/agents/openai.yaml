@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viggle Remake · 视频编辑"
+  short_description: "为指定 Remake 工作流核实源片、映射改绘帧与 pins，交付编辑提示词和参数"
+  default_prompt: "使用 $viggle-remake-prompt 独立处理我的 Remake 编辑需求，复用已核实的源片信息，按实际改动给出参考帧、参数与编辑提示词。"

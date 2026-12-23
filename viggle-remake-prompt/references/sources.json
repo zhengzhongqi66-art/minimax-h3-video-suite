@@ -1,0 +1,113 @@
+{
+  "checked_date": "2026-11-07",
+  "sources": [
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "PROMPTING.md",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/PROMPTING.md",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/PROMPTING.md",
+      "sha256": "a9e7a8b17ec51eac72fbb2303a37338a554fe60a41bc6287ceeabce86721329a",
+      "bundled_path": null
+    },
+    {
+      "repo": "MiniMaxAI/MiniMax-H3",
+      "revision": "42ed227ee7df40d41602854ae760620d6eb651fe",
+      "path": "docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/resolve/42ed227ee7df40d41602854ae760620d6eb651fe/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md",
+      "page_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md",
+      "sha256": "1e574f356716ad55612247ffb7bbccbcdb484ad96599d63c7dca1af186b1fab7",
+      "bundled_path": null
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/edit-add-whale.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/edit-add-whale.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/edit-add-whale.txt",
+      "sha256": "a1a01b31a9088d3cc6389e327e504ef61645b0b67c63edda7c2cec999f1ae17c",
+      "bundled_path": "examples/edit-add-whale.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/edit-lava-field.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/edit-lava-field.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/edit-lava-field.txt",
+      "sha256": "ece724e4cf16d98fdb85350d92e61cba1faa7ea5286398de680b220bcb9e26b1",
+      "bundled_path": "examples/edit-lava-field.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/edit-remove-turbines.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/edit-remove-turbines.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/edit-remove-turbines.txt",
+      "sha256": "1f96318408aefb50dca1672e57c614402a93068c8a10cac4de21f7d91b5508b5",
+      "bundled_path": "examples/edit-remove-turbines.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/edit-storm-rainbow.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/edit-storm-rainbow.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/edit-storm-rainbow.txt",
+      "sha256": "c9d3458625623024b01e682d7e9597992bf0c1b2779b413f7fce871b5f5fd1c5",
+      "bundled_path": "examples/edit-storm-rainbow.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/edit-watermelon-kayak.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/edit-watermelon-kayak.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/edit-watermelon-kayak.txt",
+      "sha256": "7f1677840230ca65a8847e526fdf9fc88297e06411a043ec5ce92210fc5e113c",
+      "bundled_path": "examples/edit-watermelon-kayak.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/swap-astronaut.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/swap-astronaut.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/swap-astronaut.txt",
+      "sha256": "36f3e2476ed43c9b9fe524e4e4b7afc62e45fede9dfaf245f096faf2a32f95bd",
+      "bundled_path": "examples/swap-astronaut.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/swap-aviatrix.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/swap-aviatrix.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/swap-aviatrix.txt",
+      "sha256": "8121a78eaef910dfb84087655e03516dab4ffc399c401ad9036dda3d5e37f690",
+      "bundled_path": "examples/swap-aviatrix.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/swap-card-royals.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/swap-card-royals.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/swap-card-royals.txt",
+      "sha256": "2eaef58c56e06ec15e1a068bf6958b29dd16b643cd317052ef3459e2e48d3a84",
+      "bundled_path": "examples/swap-card-royals.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/swap-flamingos.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/swap-flamingos.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/swap-flamingos.txt",
+      "sha256": "1d6be3f8c4668ff40bac69ed9cb28f9f13f9f381b3bcef10db6a46a7155b850c",
+      "bundled_path": "examples/swap-flamingos.txt"
+    },
+    {
+      "repo": "Viggle/Viggle-Remake",
+      "revision": "21665fa7a1e038e0a5312fb15f37b18d0f06f117",
+      "path": "examples/prompts/swap-pineapple-mascot.txt",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/resolve/21665fa7a1e038e0a5312fb15f37b18d0f06f117/examples/prompts/swap-pineapple-mascot.txt",
+      "page_url": "https://huggingface.co/Viggle/Viggle-Remake/blob/main/examples/prompts/swap-pineapple-mascot.txt",
+      "sha256": "362b60eced1b43d1cc3a38167e1934928f0c8f47d92a1bccdc16944809f35c64",
+      "bundled_path": "examples/swap-pineapple-mascot.txt"
+    }
+  ]
+}

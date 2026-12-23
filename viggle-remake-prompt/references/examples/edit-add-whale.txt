@@ -1,0 +1,22 @@
+subject_definitions:
+<Video 1> is the source video for the target video edit.
+<Picture 1> is a frame of the target video, exactly as the target video shows it at that moment.
+<Subject 1> is a colossal humpback whale swimming through the sea of clouds: a long dark blue-grey body with a pale knobbly head, very long white pectoral fins and a broad tail fluke, its back arching out of the cloud tops while its belly stays hidden in the cloud, wisps of cloud trailing from its fins and tail, rim-lit gold by the low sun behind it.
+
+summary:
+[video editing] The target video is an edited version of <Video 1>. The same slow drone shot over a golden sea of clouds at sunrise, with the dark mountain top below and the sun glowing at the top, but now <Subject 1>, a colossal humpback whale, glides slowly to the left through the middle cloud layer on the right half of the picture, as if the clouds were the sea.
+
+retention_analysis:
+<Video 1> (source video editing): fully_preserved - the camera drift, the mountain top, both cloud layers, their rolling motion, the sun, the sky and the colours are copied frame for frame.
+<Picture 1> (target keyframe): fully_preserved - the target video passes through this exact frame.
+<Subject 1> (appears in [Shot 1]): new - present and fully inside the frame from the first frame to the last, on the right half of the middle cloud layer, about as long as the mountain top is wide.
+
+detailed_description:
+The target video is a breathtaking, photorealistic aerial shot at sunrise, warm golden light, soft haze, with a magical touch. No text and no lettering anywhere.
+[Shot 1] From 00:00.000 to the end, one continuous shot. From the very first frame <Subject 1> is already there, fully in view on the right half of the middle cloud layer above and to the right of the dark mountain top, its head at the left pointing toward the sun and its tail fluke just inside the right edge. It glides slowly to the left the whole time, moving only a little across the frame, its long white pectoral fin sweeping down through the cloud like a wing. From 00:00.000 to 00:03.000 its back rises a little out of the cloud tops, cloud spilling off it. From 00:03.000 to 00:05.417 its tail fluke lifts and pushes down in one slow stroke, stirring a swirl of cloud behind it. At 00:05.417 it is gliding left with its tail lifted slightly, and the scene matches <Picture 1>. From 00:05.417 to 00:08.500 it dips slightly, the lower part of its body sinking into the cloud while its back and fin stay above it, and its tail makes another slow stroke. From 00:08.500 to 00:10.792 it keeps gliding left, rising again, wisps of cloud streaming from its fins. The rest of the picture - the mountain top, the rolling clouds, the sun and the slow camera drift - stays exactly as in <Video 1>.
+
+overall_soundscape:
+The soundtrack of <Video 1>, unchanged.
+
+non_diegetic_music:
+N/A
