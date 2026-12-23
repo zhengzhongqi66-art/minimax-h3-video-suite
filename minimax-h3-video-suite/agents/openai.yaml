@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiniMax H3 视频工坊 · 综合入口"
+  short_description: "按需组织原创、反推、动作迁移与纠偏，分流 Viggle Remake 专用视频编辑"
+  default_prompt: "使用 $minimax-h3-video-suite 根据交付目标选择路径：普通 H3 先明确内容与交付方式再写词，Viggle Remake 由专用模块独立交付。"
