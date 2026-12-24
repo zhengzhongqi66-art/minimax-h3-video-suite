@@ -1,5 +1,7 @@
 # 更新记录
 
+[同款带货与食品试吃细则](minimax-h3-video-suite/references/creative/real-commerce.md)
+
 [返回项目首页](README.md) · [安装与回滚](docs/setup.md#更新与回滚)
 
 ## [V1.0.1](https://github.com/zhengzhongqi66-art/minimax-h3-video-suite/tree/V1.0.1)
