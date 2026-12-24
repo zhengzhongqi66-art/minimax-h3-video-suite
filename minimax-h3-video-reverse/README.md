@@ -1,5 +1,7 @@
 # MiniMax H3 视频反推 Skill
 
+[内容拆分](references/structure-segmentation.md) · [动作迁移](references/motion-transfer.md) · [成片纠偏](references/result-repair.md)
+
 > **本地工坊版**：实际入口见 [SKILL.md](SKILL.md)。新片叙事先确认；[明确的动作迁移](references/motion-transfer.md)完整核看并映射，不强制确认剧情。普通 H3 视频由同级 [写词核心](../h3-prompt-writing/SKILL.md) 成稿。以下保留上游教程与工具沿革；其中安装命令、逐镜 Job、三字段契约和装配示例不是本套件安装或交付要求。
 
 **给 AI 一段参考视频，先确认它看懂了什么，再拿到可以复制使用的视频提示词。**
