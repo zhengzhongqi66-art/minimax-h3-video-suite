@@ -54,6 +54,8 @@ $minimax-h3-video-suite
 
 ## 技能一览
 
+按任务查看示例：[原创与分组](minimax-h3-video-suite/README.md) · [写词与配时](h3-prompt-writing/README.md) · [源片分析](minimax-h3-video-reverse/README.md) · [Viggle 编辑](viggle-remake-prompt/README.md)
+
 | 技能 | 适合的任务 | 主要输出 |
 | :--- | :--- | :--- |
 | [minimax-h3-video-suite](minimax-h3-video-suite/SKILL.md) | 从创意开始，或不确定选哪条流程 | 创作方案、素材分工、任务分流 |
